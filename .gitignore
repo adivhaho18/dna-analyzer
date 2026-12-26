@@ -1,3 +1,4 @@
 *.o
 dna_analyzer
 tests/data/
+compile_flags.txt
