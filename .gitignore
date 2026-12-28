@@ -2,3 +2,8 @@
 dna_analyzer
 tests/data/
 compile_flags.txt
+src/dna_analyzer_v3
+*.csv
+*.json
+stress_*.txt
+__pycache__/
